@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyMovieList</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background-overlay"></div>
+
+<header>
+
+    <div class="banner">
+
+        <img src="images/banner.png" class="banner-image">
+
+    </div>
+
+    <div class="profile">
+
+        <img src="images/avatar.gif" class="avatar">
+
+        <div class="profile-info">
+
+            <h1>MyMovieList</h1>
+
+            <p>
+                A personal archive of films.
+            </p>
+
+        </div>
+
+    </div>
+
+</header>
+
+<nav>
+
+    <button class="nav-button active" data-filter="all">
+
+        Everything
+
+    </button>
+
+    <button class="nav-button" data-filter="watched">
+
+        Watched
+
+    </button>
+
+    <button class="nav-button" data-filter="watchlist">
+
+        Watchlist
+
+    </button>
+
+    <button class="nav-button" data-filter="favorites">
+
+        Favorites
+
+    </button>
+
+    <input
+        id="search"
+        type="text"
+        placeholder="Search for a movie..."
+    >
+
+</nav>
+
+<main>
+
+    <section class="movie-list" id="movieList">
+
+    </section>
+
+</main>
+
+<img
+    src="images/render.png"
+    class="side-render"
+>
+
+<script src="movies.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
